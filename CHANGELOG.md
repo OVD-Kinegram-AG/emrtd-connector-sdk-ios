@@ -1,5 +1,10 @@
 # Kinegram eMRTD Connector SDK iOS - Changelog
 
+## 2.19.0
+* Fix: Documents with large data groups, e.g. a high-resolution face image, are now read completely
+* Improved: A lost chip connection is now reported with the `connectionLost` status in every phase of the read
+* Improved: More reliable reading when the chip connection is briefly interrupted
+
 ## 2.18.0
 * New: `ValidationResult.revocation` gives the revocation status of the Document Signer Certificate, checked against the Certificate Revocation Lists (CRLs) of the DocVal Service. Needs DocVal Service 1.19.1 or newer
 * Fix: `passiveAuthResult` now reports `FAILED` when the DocVal Service fails Passive Authentication because the Document Signer Certificate is revoked
