@@ -6,35 +6,35 @@
 	<dict>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Headers/KinegramEmrtdConnector-Swift.h</key>
 		<data>
-		9JeBpBnJ+17aNlsXE95hc5XvkuM=
+		AEPV0n/fjsIIJgUO8Lwl6gJKF08=
 		</data>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Info.plist</key>
 		<data>
-		e4bQb4uLZ2Q+mDuUKB4RpLNVfnw=
+		VveFxiu2eCf2LE+0OqkAuL386RM=
 		</data>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/KinegramEmrtdConnector</key>
 		<data>
-		jAgclhdoh9S2f3A/JmtnJrklK14=
+		BsuxeBJmXU+ajbLjkwVe1BwOdV8=
 		</data>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		L3wKbwH1C60pdPrVTdaLcnDX2f0=
+		Xamp0mxUJdkjQ3AKzcslc7Syr3U=
 		</data>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		279nXCSpA8dfw6f7y0UgzcjSBZs=
+		4lH9wd+XwS2kJx+QeDW0c5dG934=
 		</data>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		/jWxdpagkrLl/XbSLv29Lczba40=
+		Q/GWvRWFr62mYmhb0ctzRXa47cY=
 		</data>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ed0wB7Tz2QbmEyH0mK8nqJA+ln4=
+		FNm3YK5ftWN/qQmSWmE5ZR836qM=
 		</data>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		9dIn56t7z7JYCaTwpOLryEnrnCs=
+		4XCSwEq7w+UHzLkAWRLGSFDrV1w=
 		</data>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Modules/module.modulemap</key>
 		<data>
@@ -46,35 +46,35 @@
 		</data>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Headers/KinegramEmrtdConnector-Swift.h</key>
 		<data>
-		9JeBpBnJ+17aNlsXE95hc5XvkuM=
+		AEPV0n/fjsIIJgUO8Lwl6gJKF08=
 		</data>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Info.plist</key>
 		<data>
-		UYSFMmgLNOMBA3gbhInjfW3NVHM=
+		INxtFn0y0N70SVasKKz+dCEXS7E=
 		</data>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/KinegramEmrtdConnector</key>
 		<data>
-		DwIZTnIsOoYx9xXuJCHRspvXFYA=
+		2SRYqm8e6SPSIpj7FT06iDAdbLA=
 		</data>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<data>
-		Ifi97UYYbapfZayQ9qqeQ8F6tzs=
+		fCm2tYFAebLI1fxV9Bc1upP2tck=
 		</data>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		279nXCSpA8dfw6f7y0UgzcjSBZs=
+		4lH9wd+XwS2kJx+QeDW0c5dG934=
 		</data>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		3jsvQ0Ge/iyau5RUKtfE2E0HZSw=
+		y02DxlVq5A/wJmktIjYDRgoIjBA=
 		</data>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		462wOUi3dqBfrmRnNvhMTkoZSeE=
+		IcxSkvlAtj2qI29+w8NYo0EiDZE=
 		</data>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		bSyNZAcdJYr94JM5pv0+Y1Z8hLo=
+		mLwB1XcbT+LkR83hZ0D/yXm0HFY=
 		</data>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Modules/module.modulemap</key>
 		<data>
@@ -91,56 +91,56 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eNj8qjLbxYhHArHLg2s+kHFSslHVxlwD/vkPx2y0x/c=
+			+N5+yeayDj6DIse7stF46gX5Wzb84HS6JbX9uUdmrNs=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2WyoREC2K2THcfYRqhW7JQposTKhCiWlfAssHdjhnj4=
+			RPc4pc23sBhfJbpq34mQlUZV9A1GxEl3wExwM6ngL/A=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/KinegramEmrtdConnector</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3Kos5zLO/4FexIgNjVhk2AFA79QewXWViSskq/Php4k=
+			Tl+lBA48BazcXaDaMjPg/PwXgpJkJuaO1hdMYJZmsZw=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6jTQIPubPf0HvGMAc8nsbxoAlvytxxMtoub0kqVh9d8=
+			EQm8OdXYkbnJCU/M8lfQuVMexHdxbcH/3rA3RvwRIKk=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			p9sjE5e4usJR0ANF//4A1dnokb8RzcT8P19dfnOr7Gc=
+			ZXlkeRJZM1hETFIKgjrWZ8TSm6xpaX+CTbYULCOkXlk=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VyzpsDis72Kkxgo7Ns+Uhilpnb0CsJxOXn5P8QZSKcQ=
+			Z/Q0x2/y9zsjtDAW/Y75ckk9kkhg/4fwQ5clSl78eUs=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Jvjlf5uJRBgpkf4VZgCsGhQF1U7HOgXRPSxkATAko/A=
+			pqpgDudoafqhqoT32Mp+8rU/x4pbZQDlUYkH7BiQy9c=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6l6bqZdd1K5jWucPq6J/kE/1yye8b16Z1jF6qpYemHk=
+			K/W+d9ex6JjNYeAF1zm7w2zSYF5dXqERyb7wgmd7PKc=
 			</data>
 		</dict>
 		<key>ios-arm64-simulator/KinegramEmrtdConnector.framework/Modules/module.modulemap</key>
@@ -161,56 +161,56 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eNj8qjLbxYhHArHLg2s+kHFSslHVxlwD/vkPx2y0x/c=
+			+N5+yeayDj6DIse7stF46gX5Wzb84HS6JbX9uUdmrNs=
 			</data>
 		</dict>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1aIRsL9M8mLfG55PnGMVQHJ5qVdkK8BqKTNP5wUHg5c=
+			IIDi95xEd8Ya9Q2tIBA2nQwLKZPYdxy0dq7/XaIRx1A=
 			</data>
 		</dict>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/KinegramEmrtdConnector</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ItonMeSzNSkHMOew9ungRgL6o41dugceRZPBsmhrlyk=
+			wWbcUc5G9AL7pDiFHoM5c3bzCzSk5MW/ZwvF4M5zPDs=
 			</data>
 		</dict>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Bj/SPemLxRSSZpWQKeZ93aMACBZKAQ3Ifw7EcnGkzbU=
+			a+smeaVHY3qjS8IAZte23HyXCT29aywkbzbFDxBhgPM=
 			</data>
 		</dict>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			p9sjE5e4usJR0ANF//4A1dnokb8RzcT8P19dfnOr7Gc=
+			ZXlkeRJZM1hETFIKgjrWZ8TSm6xpaX+CTbYULCOkXlk=
 			</data>
 		</dict>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fOatw8RfqbFag8GLPcqJj5hqMcB8RtarYcD/AWeQYFU=
+			qjP53KmXwU9kapIzU6ojKRrvBpuoC7wukIyB1KvXhvw=
 			</data>
 		</dict>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			cYmW1/x+zWFbnukBcAOOpmagKx371PEH6DrbtTzWbMs=
+			FM2Q/A9GHh7Kr0YfyEJqMCTi3hADfgp0nG+fVs3pCqI=
 			</data>
 		</dict>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Modules/KinegramEmrtdConnector.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pyzz1SLy/M9V2uDSV3e6EQmovsAcRGQAfG2RaZv3ioM=
+			GRfa9UDYBrvC3Aloa4JLOabUxjvjSQf6WbV6/aq4YCQ=
 			</data>
 		</dict>
 		<key>ios-arm64/KinegramEmrtdConnector.framework/Modules/module.modulemap</key>
