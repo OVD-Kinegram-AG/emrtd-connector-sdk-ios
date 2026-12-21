@@ -27369,14 +27369,22 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "SecureMessagingInfo",
-                "printedName": "KinegramEmrtdConnector.SecureMessagingInfo",
-                "usr": "s:22KinegramEmrtdConnector19SecureMessagingInfoV"
+                "name": "Optional",
+                "printedName": "KinegramEmrtdConnector.SecureMessagingInfo?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureMessagingInfo",
+                    "printedName": "KinegramEmrtdConnector.SecureMessagingInfo",
+                    "usr": "s:22KinegramEmrtdConnector19SecureMessagingInfoV"
+                  }
+                ],
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:22KinegramEmrtdConnector13HandoverStateV19secureMessagingInfoAA06SecuregH0Vvp",
-            "mangledName": "$s22KinegramEmrtdConnector13HandoverStateV19secureMessagingInfoAA06SecuregH0Vvp",
+            "usr": "s:22KinegramEmrtdConnector13HandoverStateV19secureMessagingInfoAA06SecuregH0VSgvp",
+            "mangledName": "$s22KinegramEmrtdConnector13HandoverStateV19secureMessagingInfoAA06SecuregH0VSgvp",
             "moduleName": "KinegramEmrtdConnector",
             "declAttributes": [
               "HasStorage",
@@ -27393,14 +27401,22 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "SecureMessagingInfo",
-                    "printedName": "KinegramEmrtdConnector.SecureMessagingInfo",
-                    "usr": "s:22KinegramEmrtdConnector19SecureMessagingInfoV"
+                    "name": "Optional",
+                    "printedName": "KinegramEmrtdConnector.SecureMessagingInfo?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SecureMessagingInfo",
+                        "printedName": "KinegramEmrtdConnector.SecureMessagingInfo",
+                        "usr": "s:22KinegramEmrtdConnector19SecureMessagingInfoV"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:22KinegramEmrtdConnector13HandoverStateV19secureMessagingInfoAA06SecuregH0Vvg",
-                "mangledName": "$s22KinegramEmrtdConnector13HandoverStateV19secureMessagingInfoAA06SecuregH0Vvg",
+                "usr": "s:22KinegramEmrtdConnector13HandoverStateV19secureMessagingInfoAA06SecuregH0VSgvg",
+                "mangledName": "$s22KinegramEmrtdConnector13HandoverStateV19secureMessagingInfoAA06SecuregH0VSgvg",
                 "moduleName": "KinegramEmrtdConnector",
                 "implicit": true,
                 "accessorKind": "get"
@@ -27856,9 +27872,17 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "SecureMessagingInfo",
-                "printedName": "KinegramEmrtdConnector.SecureMessagingInfo",
-                "usr": "s:22KinegramEmrtdConnector19SecureMessagingInfoV"
+                "name": "Optional",
+                "printedName": "KinegramEmrtdConnector.SecureMessagingInfo?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SecureMessagingInfo",
+                    "printedName": "KinegramEmrtdConnector.SecureMessagingInfo",
+                    "usr": "s:22KinegramEmrtdConnector19SecureMessagingInfoV"
+                  }
+                ],
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -27951,8 +27975,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:22KinegramEmrtdConnector13HandoverStateV19secureMessagingInfo19maxTransceiveLength0I9BlockSize0i8ResponseK09filesRead09accessKeyH019activeAuthChallenge02caD4Data9sessionIdAcA06SecuregH0V_S3iSDyAA18ElementaryFileNameO10Foundation0W0VGAA06AccessrH0VASSgAA010CAHandoverW0VSgSSSgtcfc",
-            "mangledName": "$s22KinegramEmrtdConnector13HandoverStateV19secureMessagingInfo19maxTransceiveLength0I9BlockSize0i8ResponseK09filesRead09accessKeyH019activeAuthChallenge02caD4Data9sessionIdAcA06SecuregH0V_S3iSDyAA18ElementaryFileNameO10Foundation0W0VGAA06AccessrH0VASSgAA010CAHandoverW0VSgSSSgtcfc",
+            "usr": "s:22KinegramEmrtdConnector13HandoverStateV19secureMessagingInfo19maxTransceiveLength0I9BlockSize0i8ResponseK09filesRead09accessKeyH019activeAuthChallenge02caD4Data9sessionIdAcA06SecuregH0VSg_S3iSDyAA18ElementaryFileNameO10Foundation0W0VGAA06AccessrH0VATSgAA010CAHandoverW0VSgSSSgtcfc",
+            "mangledName": "$s22KinegramEmrtdConnector13HandoverStateV19secureMessagingInfo19maxTransceiveLength0I9BlockSize0i8ResponseK09filesRead09accessKeyH019activeAuthChallenge02caD4Data9sessionIdAcA06SecuregH0VSg_S3iSDyAA18ElementaryFileNameO10Foundation0W0VGAA06AccessrH0VATSgAA010CAHandoverW0VSgSSSgtcfc",
             "moduleName": "KinegramEmrtdConnector",
             "declAttributes": [
               "AccessControl"
@@ -47549,21 +47573,21 @@
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/EmrtdConnection.swift",
       "kind": "Array",
-      "offset": 26570,
+      "offset": 27333,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/EmrtdConnection.swift",
       "kind": "IntegerLiteral",
-      "offset": 30248,
+      "offset": 31011,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/EmrtdConnection.swift",
       "kind": "BooleanLiteral",
-      "offset": 41021,
+      "offset": 42248,
       "length": 4,
       "value": "true"
     },
@@ -47633,28 +47657,28 @@
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/EmrtdReader.swift",
       "kind": "BooleanLiteral",
-      "offset": 16457,
+      "offset": 16550,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/EmrtdReader.swift",
       "kind": "BooleanLiteral",
-      "offset": 28049,
+      "offset": 28269,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/EmrtdReader.swift",
       "kind": "BooleanLiteral",
-      "offset": 28086,
+      "offset": 28306,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/EmrtdReader.swift",
       "kind": "BooleanLiteral",
-      "offset": 39755,
+      "offset": 40025,
       "length": 5,
       "value": "false"
     },
@@ -48641,245 +48665,245 @@
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "StringLiteral",
-      "offset": 8457,
+      "offset": 8572,
       "length": 9,
       "value": "\"SUCCESS\""
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "StringLiteral",
-      "offset": 8485,
+      "offset": 8600,
       "length": 8,
       "value": "\"FAILED\""
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "StringLiteral",
-      "offset": 8517,
+      "offset": 8632,
       "length": 13,
       "value": "\"UNAVAILABLE\""
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12108,
+      "offset": 12223,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12113,
+      "offset": 12228,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12167,
+      "offset": 12282,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12172,
+      "offset": 12287,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12226,
+      "offset": 12341,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12231,
+      "offset": 12346,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12285,
+      "offset": 12400,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12290,
+      "offset": 12405,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12344,
+      "offset": 12459,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12349,
+      "offset": 12464,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12403,
+      "offset": 12518,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12408,
+      "offset": 12523,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12462,
+      "offset": 12577,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12467,
+      "offset": 12582,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12521,
+      "offset": 12636,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12526,
+      "offset": 12641,
       "length": 1,
       "value": "7"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12580,
+      "offset": 12695,
       "length": 1,
       "value": "1"
-    },
-    {
-      "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
-      "kind": "IntegerLiteral",
-      "offset": 12585,
-      "length": 1,
-      "value": "8"
-    },
-    {
-      "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
-      "kind": "IntegerLiteral",
-      "offset": 12640,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
-      "kind": "IntegerLiteral",
-      "offset": 12645,
-      "length": 1,
-      "value": "9"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
       "offset": 12700,
       "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12755,
+      "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12705,
+      "offset": 12760,
+      "length": 1,
+      "value": "9"
+    },
+    {
+      "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12815,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12820,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12761,
+      "offset": 12876,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12766,
+      "offset": 12881,
       "length": 2,
       "value": "11"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12822,
+      "offset": 12937,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12827,
+      "offset": 12942,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12883,
+      "offset": 12998,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12888,
+      "offset": 13003,
       "length": 2,
       "value": "13"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12944,
+      "offset": 13059,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 12949,
+      "offset": 13064,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 13005,
+      "offset": 13120,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtd\/HandoverHandback.swift",
       "kind": "IntegerLiteral",
-      "offset": 13010,
+      "offset": 13125,
       "length": 2,
       "value": "15"
     },
@@ -49250,56 +49274,56 @@
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtdConnector\/EmrtdConnector.swift",
       "kind": "Dictionary",
-      "offset": 1945,
+      "offset": 2205,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtdConnector\/EmrtdConnector.swift",
       "kind": "Dictionary",
-      "offset": 1978,
+      "offset": 2238,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtdConnector\/EmrtdConnector.swift",
       "kind": "BooleanLiteral",
-      "offset": 2009,
+      "offset": 2269,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtdConnector\/EmrtdConnector.swift",
       "kind": "BooleanLiteral",
-      "offset": 2038,
+      "offset": 2298,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtdConnector\/EmrtdConnector.swift",
       "kind": "BooleanLiteral",
-      "offset": 3797,
+      "offset": 4057,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtdConnector\/EmrtdConnector.swift",
       "kind": "BooleanLiteral",
-      "offset": 4830,
+      "offset": 5090,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtdConnector\/EmrtdConnector.swift",
       "kind": "BooleanLiteral",
-      "offset": 12759,
+      "offset": 13019,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtdConnector\/EmrtdConnector.swift",
       "kind": "BooleanLiteral",
-      "offset": 14088,
+      "offset": 14348,
       "length": 5,
       "value": "false"
     },
@@ -49488,14 +49512,14 @@
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtdConnector\/Models\/Messages.swift",
       "kind": "IntegerLiteral",
-      "offset": 16849,
+      "offset": 16896,
       "length": 4,
       "value": "0x01"
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtdConnector\/Models\/Messages.swift",
       "kind": "IntegerLiteral",
-      "offset": 16870,
+      "offset": 16917,
       "length": 4,
       "value": "0x02"
     },
@@ -49649,7 +49673,7 @@
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtdConnector\/WebSocket\/WebSocketSessionCoordinator.swift",
       "kind": "FloatLiteral",
-      "offset": 26540,
+      "offset": 26496,
       "length": 4,
       "value": "22.0"
     },
@@ -49658,14 +49682,14 @@
       "kind": "StringLiteral",
       "offset": 258,
       "length": 8,
-      "value": "\"2.20.0\""
+      "value": "\"2.20.1\""
     },
     {
       "filePath": "\/Users\/ci-macos-01\/builds\/YpvfRXgy\/0\/kta\/emrtd-sdk-ios\/Sources\/KinegramEmrtdInfo.swift",
       "kind": "StringLiteral",
       "offset": 370,
       "length": 16,
-      "value": "\"20261208081045\""
+      "value": "\"20261221172355\""
     }
   ]
 }

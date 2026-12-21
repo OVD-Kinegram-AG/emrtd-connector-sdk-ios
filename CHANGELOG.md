@@ -1,5 +1,9 @@
 # Kinegram eMRTD Connector SDK iOS - Changelog
 
+## 2.20.1 - 2026-12-21
+* Fix: Documents without access control, such as some older passports, can now be read
+* Changed: CocoaPods is no longer supported. CocoaPods Trunk accepts no new versions, so 2.19.0 is the last version there. Use Swift Package Manager
+
 ## 2.20.0 - 2026-12-08
 * Improved: Updated the bundled OpenSSL to the latest long-term support release
 

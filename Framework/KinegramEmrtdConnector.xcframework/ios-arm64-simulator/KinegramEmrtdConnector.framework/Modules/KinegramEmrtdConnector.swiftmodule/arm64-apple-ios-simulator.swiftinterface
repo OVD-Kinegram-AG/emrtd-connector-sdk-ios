@@ -851,7 +851,7 @@ public typealias PaceDomainParameterInfo = (protocolObjectIdentifier: KinegramEm
   public init(from decoder: any Swift::Decoder) throws
 }
 @_documentation(visibility: internal) public struct HandoverState : Swift::Codable, Swift::Sendable {
-  public let secureMessagingInfo: KinegramEmrtdConnector::SecureMessagingInfo
+  public let secureMessagingInfo: KinegramEmrtdConnector::SecureMessagingInfo?
   public let maxTransceiveLength: Swift::Int
   public let maxBlockSize: Swift::Int
   public let maxResponseLength: Swift::Int
@@ -860,7 +860,7 @@ public typealias PaceDomainParameterInfo = (protocolObjectIdentifier: KinegramEm
   public let activeAuthChallenge: Foundation::Data?
   public let caHandoverData: KinegramEmrtdConnector::CAHandoverData?
   public let sessionId: Swift::String?
-  public init(secureMessagingInfo: KinegramEmrtdConnector::SecureMessagingInfo, maxTransceiveLength: Swift::Int, maxBlockSize: Swift::Int, maxResponseLength: Swift::Int, filesRead: [KinegramEmrtdConnector::ElementaryFileName : Foundation::Data], accessKeyInfo: KinegramEmrtdConnector::AccessKeyInfo, activeAuthChallenge: Foundation::Data? = nil, caHandoverData: KinegramEmrtdConnector::CAHandoverData? = nil, sessionId: Swift::String? = nil)
+  public init(secureMessagingInfo: KinegramEmrtdConnector::SecureMessagingInfo?, maxTransceiveLength: Swift::Int, maxBlockSize: Swift::Int, maxResponseLength: Swift::Int, filesRead: [KinegramEmrtdConnector::ElementaryFileName : Foundation::Data], accessKeyInfo: KinegramEmrtdConnector::AccessKeyInfo, activeAuthChallenge: Foundation::Data? = nil, caHandoverData: KinegramEmrtdConnector::CAHandoverData? = nil, sessionId: Swift::String? = nil)
   public func encode(to encoder: any Swift::Encoder) throws
   public init(from decoder: any Swift::Decoder) throws
 }
